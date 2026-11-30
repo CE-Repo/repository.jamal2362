@@ -30,3 +30,7 @@
 	path = addons/script.reboottoandroid
 	url = https://github.com/CE-Repo/script.reboottoandroid.git
 	branch = main
+[submodule "addons/skin.moonrise"]
+	path = addons/skin.moonrise
+	url = https://github.com/CE-Repo/skin.moonrise.git
+	branch = main
