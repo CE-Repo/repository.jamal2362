@@ -272,7 +272,7 @@
             <fanart>fanart.png</fanart>
         </assets>
     </extension>
-</addon><addon id="skin.moonrise" version="1.40.0" name="Moonrise" provider-name="jamal2362">
+</addon><addon id="skin.moonrise" version="2.01.0" name="Moonrise" provider-name="jamal2362">
 	<requires>
 		<import addon="xbmc.gui" version="5.18.0" />
 		<import addon="script.skinvariables" version="2.3.15" />
