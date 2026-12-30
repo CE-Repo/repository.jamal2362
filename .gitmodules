@@ -34,3 +34,11 @@
 	path = addons/skin.moonrise
 	url = https://github.com/CE-Repo/skin.moonrise.git
 	branch = main
+[submodule "addons/script.district.helper"]
+	path = addons/script.district.helper
+	url = https://github.com/CE-Repo/script.district.helper.git
+	branch = main
+[submodule "addons/skin.district"]
+	path = addons/skin.district
+	url = https://github.com/CE-Repo/skin.district.git
+	branch = main

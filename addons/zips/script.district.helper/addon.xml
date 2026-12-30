@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.district.helper" version="1.0.0" name="District Helper" provider-name="jamal2362">
+	<requires>
+		<import addon="xbmc.python" version="3.0.1"/>
+		<import addon="script.module.pil" version="1.1.7"/>
+	</requires>
+	<extension point="xbmc.python.library" library="default.py"/>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">Scripts of the District skin.</summary>
+		<description lang="en_GB">What the District skin does in the background and in its settings: film colours, ratings, search, the next episode, menu, widgets and more. It is installed with the skin.</description>
+		<summary lang="de_DE">Skripte des Skins District.</summary>
+		<description lang="de_DE">Was der Skin District im Hintergrund und in seinen Einstellungen erledigt: Filmfarben, Bewertungen, Suche, nächste Folge, Menü, Widgets und mehr. Es wird mit dem Skin installiert.</description>
+		<platform>all</platform>
+		<license>MIT</license>
+		<source>https://github.com/CE-Repo/script.district.helper</source>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
+	</extension>
+</addon>
