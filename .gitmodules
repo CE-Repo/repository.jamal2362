@@ -42,11 +42,3 @@
 	path = addons/skin.district
 	url = https://github.com/CE-Repo/skin.district.git
 	branch = main
-[submodule "addons/plugin.video.themoviedb.helper"]
-	path = addons/plugin.video.themoviedb.helper
-	url = https://github.com/jurialmunkey/plugin.video.themoviedb.helper.git
-	branch = nexus
-[submodule "addons/script.module.jurialmunkey"]
-	path = addons/script.module.jurialmunkey
-	url = https://github.com/jurialmunkey/script.module.jurialmunkey.git
-	branch = main
