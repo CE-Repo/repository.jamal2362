@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>District for Kodi</title>
+<meta name="description" content="District is a dark skin for Kodi 22. The colour comes only from the film: the accent follows each title's logo.">
+<meta name="theme-color" content="#0e0c0a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="District for Kodi">
+<meta property="og:description" content="Cinema after dark. The colour comes only from the film.">
+<meta property="og:url" content="https://ce-repo.github.io/repository.jamal2362/district/">
+<meta property="og:image" content="https://ce-repo.github.io/repository.jamal2362/district/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/DistrictDisplay-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="#top"><img src="img/icon-64.png" width="32" height="32" alt="">District</a>
+  <nav aria-label="Page">
+    <a href="#home">Home</a>
+    <a href="#info">Info page</a>
+    <a href="#library">Library</a>
+    <a href="#player">Player</a>
+    <a class="keep" href="#install">Install</a>
+    <a class="keep" href="https://github.com/CE-Repo/repository.jamal2362">GitHub</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<div class="opening" data-accent="film">
+  <div class="wrap">
+    <div class="intro">
+      <h1>Cinema after&nbsp;dark.</h1>
+      <p>District is a dark skin for Kodi 22. On Home and the info pages, the accent comes from the film’s own logo. Pick one and watch this page follow.</p>
+    </div>
+    <div class="stage">
+      <div class="tv shot">
+        <button type="button" class="screen" aria-label="Enlarge this screen"><img class="on" src="img/home-dune.webp" srcset="img/home-dune-s.webp 960w, img/home-dune.webp 1920w" sizes="(max-width:900px) 94vw, 986px" fetchpriority="high" alt="Home screen of District with Dune: Part Two in the spotlight"></button>
+      </div>
+      <ul class="films" aria-label="Film on the screen">
+        <li><button type="button" data-film="dune" data-r="8.4 60 8.1 92 95 8.6 79" data-oscars="2" style="--c:#f59e40" aria-pressed="true">Dune: Part Two</button></li>
+        <li><button type="button" data-film="interstellar" data-r="8.7 17 8.4 73 87 8.8 74" data-oscars="1" style="--c:#4e89ee" aria-pressed="false">Interstellar</button></li>
+        <li><button type="button" data-film="spiderverse" data-r="8.5 44 8.3 95 95 8.8 86" data-oscars="0" style="--c:#737fee" aria-pressed="false">Across the Spider-Verse</button></li>
+        <li><button type="button" data-film="coco" data-r="8.4 75 8.2 97 94 8.5 81" data-oscars="2" style="--c:#f2753a" aria-pressed="false">Coco</button></li>
+        <li><button type="button" data-film="lionking" data-r="8.5 38 8.2 92 93 8.4 88" data-oscars="2" style="--c:#e88451" aria-pressed="false">The Lion King</button></li>
+        <li><button type="button" data-film="2001" data-r="8.3 107 8.0 91 88 7.8 84" data-oscars="1" style="--c:#f0ece9" aria-pressed="false">2001: A Space Odyssey</button></li>
+        <li><button type="button" data-film="joker" data-r="8.3 91 8.1 68 89 8.3 59" data-oscars="2" style="--c:#f0ece9" aria-pressed="false">Joker</button></li>
+        <li><button type="button" data-film="spiritedaway" data-r="8.6 32 8.5 96 99 8.7 96" data-oscars="1" style="--c:#f0ece9" aria-pressed="false">Spirited Away</button></li>
+        <li><button type="button" data-film="alien" data-r="8.5 51 8.1 93 94 8.3 89" data-oscars="1" style="--c:#a9cf44" aria-pressed="false">Alien</button></li>
+        <li><button type="button" data-film="inception" data-r="8.8 13 8.3 86 91 8.7 74" data-oscars="4" style="--c:#f0463e" aria-pressed="false">Inception</button></li>
+        <li><button type="button" data-film="matrix" data-r="8.7 16 8.2 83 85 8.7 73" data-oscars="4" style="--c:#6ddc45" aria-pressed="false">The Matrix</button></li>
+        <li><button type="button" data-film="darkknight" data-r="9.1 3 8.5 94 94 8.9 85" data-oscars="2" style="--c:#47c4f2" aria-pressed="false">The Dark Knight</button></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section class="ratings" data-accent="film" aria-live="polite">
+  <div class="wrap cols">
+    <div>
+      <h2>Six ratings, and the Oscars</h2>
+      <p class="lead">The row under each title has six places. You choose the ratings and their order, and if a film has won Oscars, they take the last place. The ratings come through TMDb Helper; most of them need your own API keys for OMDb and MDbList.</p>
+    </div>
+    <div>
+      <p class="now"><span id="now">Dune: Part Two</span><span id="oscars">2 Oscars</span></p>
+      <dl class="six" id="six">
+        <div><dt>IMDb, <span id="place">place 60</span> in the Top&nbsp;250</dt><dd>8.4</dd></div>
+        <div><dt>TMDb</dt><dd>8.1</dd></div>
+        <div><dt>Rotten Tomatoes</dt><dd>92%</dd></div>
+        <div><dt>Popcornmeter</dt><dd>95%</dd></div>
+        <div><dt>Trakt</dt><dd>8.6</dd></div>
+        <div><dt>Metacritic</dt><dd>79%</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="home" data-accent="#55d891">
+  <div class="wrap">
+    <div class="head">
+      <h2>A Home you arrange yourself</h2>
+      <p class="lead">The spotlight shows the title you have selected in the rows below it. Add up to ten widgets of your own and put the menu bar in the order you like.</p>
+    </div>
+    <div class="pair">
+      <figure class="shot">
+        <button type="button" aria-label="Enlarge: Home screen with a row of TV shows, Breaking Bad selected"><img src="img/home-shows-s.webp" srcset="img/home-shows-s.webp 960w, img/home-shows.webp 1920w" sizes="(max-width:640px) 94vw, (max-width:1300px) 46vw, 604px" width="1920" height="1080" loading="lazy" decoding="async" alt="Home screen with a row of TV shows, Breaking Bad selected"></button>
+        <figcaption><h3>Shows</h3><p>Breaking Bad brings its green along, right down to the focus frame.</p></figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" aria-label="Enlarge: Home screen with a row of film collections, Star Wars selected"><img src="img/home-collections-s.webp" srcset="img/home-collections-s.webp 960w, img/home-collections.webp 1920w" sizes="(max-width:640px) 94vw, (max-width:1300px) 46vw, 604px" width="1920" height="1080" loading="lazy" decoding="async" alt="Home screen with a row of film collections, Star Wars selected"></button>
+        <figcaption><h3>Collections</h3><p>A widget can show part of your library, a playlist or an add-on.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="info" data-accent="#f59e40">
+  <div class="wrap">
+    <div class="head">
+      <h2>Everything about a film on one page</h2>
+      <p class="lead">Scroll down from the plot to the cast, the rest of the series, recommendations, trailers, images and reviews. Everyone in the cast has a page of their own.</p>
+    </div>
+    <div class="pair">
+      <figure class="shot all">
+        <button type="button" aria-label="Enlarge: Info page of Dune: Part Two with plot, ratings and cast"><img src="img/info-s.webp" srcset="img/info-s.webp 960w, img/info.webp 1920w" sizes="(max-width:1300px) 94vw, 1240px" width="1920" height="1080" loading="lazy" decoding="async" alt="Info page of Dune: Part Two with plot, ratings and cast"></button>
+      </figure>
+      <figure class="shot">
+        <button type="button" aria-label="Enlarge: Info page scrolled to the film series and recommendations"><img src="img/info-recs-s.webp" srcset="img/info-recs-s.webp 960w, img/info-recs.webp 1920w" sizes="(max-width:640px) 94vw, (max-width:1300px) 46vw, 604px" width="1920" height="1080" loading="lazy" decoding="async" alt="Info page scrolled to the film series and recommendations"></button>
+        <figcaption><h3>Series and recommendations</h3><p>The other parts first, then what to watch next.</p></figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" aria-label="Enlarge: Info page scrolled to trailers and images"><img src="img/info-media-s.webp" srcset="img/info-media-s.webp 960w, img/info-media.webp 1920w" sizes="(max-width:640px) 94vw, (max-width:1300px) 46vw, 604px" width="1920" height="1080" loading="lazy" decoding="async" alt="Info page scrolled to trailers and images"></button>
+        <figcaption><h3>Trailers and images</h3><p>Watch the trailer or leaf through the stills.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="library" class="views" data-accent="#85ade6">
+  <div class="wrap">
+    <div class="head">
+      <h2>Seven views of the same library</h2>
+      <p class="lead">Films, shows and seasons can each have their own. The dark blue is the default background, and you can change it.</p>
+    </div>
+    <ul class="tabs" aria-label="Library view">
+      <li><button type="button" data-view="grid" data-note="Posters beside a card with the plot, ratings, cast, running time and the time it would end." aria-pressed="true">Grid</button></li>
+      <li><button type="button" data-view="wall" data-note="Nothing but posters: thirty films on one screen." aria-pressed="false">Wall</button></li>
+      <li><button type="button" data-view="spotlight" data-note="The film fills the screen, its neighbours wait in a row below." aria-pressed="false">Spotlight</button></li>
+      <li><button type="button" data-view="wide" data-note="Landscape images with the title already in the picture." aria-pressed="false">Wide</button></li>
+      <li><button type="button" data-view="rows" data-note="A picture, the key facts and the plot for each title." aria-pressed="false">Rows</button></li>
+      <li><button type="button" data-view="list" data-note="Titles only, for long libraries and quick scrolling." aria-pressed="false">List</button></li>
+      <li><button type="button" data-view="episodes" data-note="Season tabs on top, every episode with its picture and plot below." aria-pressed="false">Episodes</button></li>
+    </ul>
+    <div class="shot">
+      <button type="button" class="screen" aria-label="Enlarge this view"><img class="on" src="img/view-grid-s.webp" srcset="img/view-grid-s.webp 960w, img/view-grid.webp 1920w" sizes="(max-width:1300px) 94vw, 1240px" loading="lazy" alt="Library in the Grid view"></button>
+    </div>
+    <p class="note" id="note" aria-live="polite">Posters beside a card with the plot, ratings, cast, running time and the time it would end.</p>
+  </div>
+</section>
+
+<section id="shows" data-accent="#55d891">
+  <div class="wrap side">
+    <div>
+      <h2>Shows, season by season</h2>
+      <p class="lead">Each season says how many episodes are left. Spoiler protection hides the plot and blurs the picture of anything you have not seen yet.</p>
+    </div>
+    <figure class="shot">
+        <button type="button" aria-label="Enlarge: Seasons of Breaking Bad with the number of episodes left to watch"><img src="img/show-seasons-s.webp" srcset="img/show-seasons-s.webp 960w, img/show-seasons.webp 1920w" sizes="(max-width:900px) 94vw, 780px" width="1920" height="1080" loading="lazy" decoding="async" alt="Seasons of Breaking Bad with the number of episodes left to watch"></button>
+      </figure>
+  </div>
+</section>
+
+<section id="player" class="player" data-accent="#e97d21">
+  <div class="wrap head">
+    <h2>A player that stays out of the way</h2>
+    <p class="lead">The picture runs into a black gradient, and the controls sit on it. If you prefer, choose an even surface or a card, in a colour of your own or that of the film. The moon button is <em>Sleep after this</em>: when the film ends, playback stops and the screensaver takes over.</p>
+  </div>
+  <figure class="shot full">
+        <button type="button" aria-label="Enlarge: Video controls on a black gradient over a scene from Dune: Part Two"><img src="img/player-s.webp" srcset="img/player-s.webp 960w, img/player.webp 1920w" sizes="100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Video controls on a black gradient over a scene from Dune: Part Two"></button>
+      </figure>
+  <div class="wrap pair">
+    <figure class="shot">
+        <button type="button" aria-label="Enlarge: Cast of the film shown inside the player"><img src="img/player-cast-s.webp" srcset="img/player-cast-s.webp 960w, img/player-cast.webp 1920w" sizes="(max-width:640px) 94vw, (max-width:1300px) 46vw, 604px" width="1920" height="1080" loading="lazy" decoding="async" alt="Cast of the film shown inside the player"></button>
+        <figcaption><h3>Cast in the player</h3><p>Press Down for the rows below the buttons, without leaving the film.</p></figcaption>
+      </figure>
+    <figure class="shot">
+        <button type="button" aria-label="Enlarge: Up Next popup with the next episode of Breaking Bad"><img src="img/upnext-s.webp" srcset="img/upnext-s.webp 960w, img/upnext.webp 1920w" sizes="(max-width:640px) 94vw, (max-width:1300px) 46vw, 604px" width="1920" height="1080" loading="lazy" decoding="async" alt="Up Next popup with the next episode of Breaking Bad"></button>
+        <figcaption><h3>Up Next</h3><p>The next episode offers itself shortly before this one ends.</p></figcaption>
+      </figure>
+  </div>
+</section>
+
+<section id="search" data-accent="#85ade6">
+  <div class="wrap">
+    <div class="head">
+      <h2>Find it, then make it yours</h2>
+      <p class="lead">While you type, District looks through your library, live TV and TMDb. Every colour, row and detail can be changed in the skin settings.</p>
+    </div>
+    <div class="pair">
+      <figure class="shot all">
+        <button type="button" aria-label="Enlarge: Search for Star with results from the library and TMDb"><img src="img/search-s.webp" srcset="img/search-s.webp 960w, img/search.webp 1920w" sizes="(max-width:1300px) 94vw, 1240px" width="1920" height="1080" loading="lazy" decoding="async" alt="Search for Star with results from the library and TMDb"></button>
+      </figure>
+      <figure class="shot">
+        <button type="button" aria-label="Enlarge: Skin settings, category Colours"><img src="img/settings-s.webp" srcset="img/settings-s.webp 960w, img/settings.webp 1920w" sizes="(max-width:640px) 94vw, (max-width:1300px) 46vw, 604px" width="1920" height="1080" loading="lazy" decoding="async" alt="Skin settings, category Colours"></button>
+        <figcaption><h3>Colours for everything</h3><p>Buttons, focus frame, markers and menu bar follow the background or take a colour of their own.</p></figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" aria-label="Enlarge: Dialog for the background colour with a preview"><img src="img/settings-colour-s.webp" srcset="img/settings-colour-s.webp 960w, img/settings-colour.webp 1920w" sizes="(max-width:640px) 94vw, (max-width:1300px) 46vw, 604px" width="1920" height="1080" loading="lazy" decoding="async" alt="Dialog for the background colour with a preview"></button>
+        <figcaption><h3>Preview before you decide</h3><p>Pick one of the background colours or enter your own. The small screen shows the result.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="install" class="install" data-accent="#85ade6">
+  <div class="wrap">
+    <div class="head"><h2>Install District</h2></div>
+    <div class="cols">
+      <ol class="steps">
+        <li><h3>Allow unknown sources</h3><p>In Kodi, under <strong>Settings → System → Add-ons</strong>.</p></li>
+        <li><h3>Add the source</h3><p>Under <strong>Settings → File manager → Add source</strong>, enter this address:</p><p><code>https://ce-repo.github.io/repository.jamal2362/</code></p></li>
+        <li><h3>Install the repository</h3><p>Under <strong>Settings → Add-ons → Install from zip file</strong>, open the new source and choose <code>repository.jamal2362-4.0.zip</code>.</p></li>
+        <li><h3>Install District</h3><p>Under <strong>Install from repository → Jamal2362 Repository → Look and feel → Skin</strong>. Kodi fetches everything the skin requires and keeps it up to date.</p></li>
+        <li><h3>Switch to District</h3><p>Kodi asks after the installation. Later you find it under <strong>Settings → Interface → Skin</strong>.</p></li>
+      </ol>
+      <div>
+        <h3 class="big">What it needs</h3>
+        <ul class="needs">
+          <li><strong>Kodi 22 “Piers” or later</strong><p>In English or German</p></li>
+          <li><strong>script.district.helper</strong><p>The scripts of the skin, installed along with it</p></li>
+          <li><a href="https://github.com/im85288/service.upnext">service.upnext</a><p>Announces the next episode, installed along with it</p></li>
+          <li><a href="https://github.com/jurialmunkey/plugin.video.themoviedb.helper">plugin.video.themoviedb.helper</a><p>Optional, 6.22.7 or later, from Kodi’s own repository: online ratings, artwork, recommendations, people and online search</p></li>
+          <li><a href="https://github.com/phil65/plugin.program.autocompletion">plugin.program.autocompletion</a><p>Optional, 2.0.0 or later: suggestions on the keyboard</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <p>All pictures are unretouched screenshots of District 2.87.0 in Kodi 22. They show a test library: titles, texts, cast, artwork, ratings and Oscars are real (as of 30 December 2026). The video files are placeholders, so resolution, HDR, audio format and watched state are sample data, and the pictures in the player are stills.</p>
+      <p>The skin is under the MIT licence. Archivo and Inter are under the SIL Open Font License.</p>
+    </div>
+    <div>
+      <p>Information courtesy of IMDb (<a href="https://www.imdb.com">https://www.imdb.com</a>). Used with permission.</p>
+      <p>This product uses the TMDB API but is not endorsed or certified by TMDB. Artwork also from <a href="https://fanart.tv">fanart.tv</a>.</p>
+      <p>Film artwork, logos and rating marks belong to their owners. District is not affiliated with them, nor with Kodi.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="big" aria-label="Screenshot in full size">
+  <img alt="">
+  <div class="bar"><p></p><button type="button" data-go="-1">Back</button><button type="button" data-go="1">Next</button><button type="button" data-close>Close</button></div>
+</dialog>
+
+<script src="page.js"></script>
+</body>
+</html>
